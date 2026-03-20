@@ -10,7 +10,6 @@ JavaScript learning.
 
 ## Technologies Used
 - HTML5
-- CSS3
 - JavaScript
 
 
@@ -32,4 +31,4 @@ JavaScript manupilation
 Getting the correct symbols when writting JavaScript
 
 ## Live Demo (if deployed)
-[View Live Demo](https://your-deployed-url.com)
+[View Live Demo]( https://denzelanyiko3-source.github.io/iyf-s10-week-04-denzelanyiko3-source/)
